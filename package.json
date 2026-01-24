@@ -1,0 +1,21 @@
+{
+  "name": "rss-news",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "tauri": "tauri",
+    "dev": "tauri dev",
+    "build": "tauri build"
+  },
+  "dependencies": {
+    "@popperjs/core": "^2.11.8",
+    "@tauri-apps/api": "^2.9.1",
+    "bootstrap": "^5.3.3",
+    "bootstrap-icons": "^1.13.1"
+  },
+  "devDependencies": {
+    "@tauri-apps/cli": "^2",
+    "sass": "^1.69.7"
+  }
+}
